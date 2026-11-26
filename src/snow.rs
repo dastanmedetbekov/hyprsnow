@@ -56,9 +56,9 @@ impl Snowflake {
         }
     }
 
-    fn reset(&mut self, width: f32, height: f32, config: &SnowConfig, rng: &mut impl Rng) {
+    fn reset(&mut self, width: f32, _height: f32, config: &SnowConfig, rng: &mut impl Rng) {
         self.x = rng.random_range(0.0..width);
-        self.y = rng.random_range(-self.radius..height);
+        self.y = -self.radius;
         self.radius = rng.random_range(config.size_min..config.size_max);
         self.speed = rng.random_range(config.speed_min..config.speed_max);
         self.phase = rng.random_range(0.0..std::f32::consts::TAU);
