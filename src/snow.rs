@@ -1,9 +1,8 @@
 use crate::config::{ConfigEvent, SnowConfig, spawn_config_watcher};
 use crate::hyprland::{
-    MonitorRect, WindowRect, get_hyprland_windows, get_monitors_with_fullscreen_state,
+    Address, MonitorRect, WindowRect, get_hyprland_windows, get_monitors_with_fullscreen_state,
     get_total_screen_bounds, spawn_event_listener,
 };
-use hyprland::shared::Address;
 use iced::widget::image::Handle as ImageHandle;
 use iced::mouse::Cursor;
 use iced::widget::canvas::{self, Canvas, Frame, Geometry, Path};
